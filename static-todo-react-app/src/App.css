@@ -1,0 +1,48 @@
+header {
+    width: 100%;
+    text-align: center;
+}
+
+.profile-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.profile-card {
+    width: 200px;
+    margin: 1rem;
+    padding: 1.25rem;
+    border: 1px solid #d8d8d8;
+    border-radius: 12px;
+    background-color: #f8f8f8;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+    transition:
+        transform 0.2s,
+        box-shadow 0.2s;
+}
+/* 
+transform 0.2s - transform in hover will take two seconds to move
+box-shadow 0.2s - shadow changes in two seconds
+*/
+
+h3 {
+    margin-top: 0;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.profile-info {
+    margin: 0.5rem 0;
+    line-height: 1.5;
+}
+
+.profile-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
+}
+/* box-shadow: horizontal-offset vertical-offset blur color; 
+
+transform - card slides up 5 pixels
+box-shadow - changes to blurrier and darker
+*/
